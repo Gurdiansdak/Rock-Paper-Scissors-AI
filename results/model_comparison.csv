@@ -1,0 +1,7 @@
+Model,Test Accuracy (%),Test Loss
+Initial CNN,70.43,0.7449
+Improved Custom CNN,84.14,0.4307
+MobileNetV2 Baseline,87.1,0.3676
+MobileNetV2 Fine-Tuned,92.47,0.1372
+Final Model - Original Dataset,89.78,0.3046
+Final Model - New Dataset,100.0,0.0013
