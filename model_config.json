@@ -1,0 +1,14 @@
+{
+    "model_name": "Rock Paper Scissors MobileNetV2",
+    "model_file": "rock_paper_scissors_final.keras",
+    "image_size": 224,
+    "channels": 3,
+    "class_names": [
+        "rock",
+        "paper",
+        "scissors"
+    ],
+    "normalization": "0-1",
+    "original_dataset_accuracy": 89.78,
+    "new_dataset_accuracy": 100.0
+}
